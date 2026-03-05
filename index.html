@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Grana Ninja Azul | Calendário Financeiro</title>
+
+<meta name="description" content="Planilha financeira mensal com histórico automático.">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<h1 class="header__title"> Missão economizar</h1>
+<p class="header__subtitle">Controle financeiro mensal</p>
+
+</header>
+
+<main class="container">
+
+<section class="card">
+
+<h2 class="card__title">Selecionar Mês</h2>
+
+<input type="month" id="mesSelecionado" class="input">
+
+</section>
+
+
+<section class="card">
+
+<h2 class="card__title">Salário do Mês</h2>
+
+<input id="salario" type="number" class="input">
+
+</section>
+
+
+<section class="card">
+
+<h2 class="card__title">Caixa</h2>
+
+<div class="grid">
+
+<div class="field">
+<label>Dinheiro já guardado</label>
+<input id="caixaGuardado" type="number" class="input">
+</div>
+
+<div class="field">
+<label>Dinheiro que vai guardar esse mês</label>
+<input id="caixaGuardarMes" type="number" class="input">
+</div>
+
+</div>
+
+</section>
+
+
+<section class="card">
+
+<h2 class="card__title">Faturas</h2>
+
+<table class="table">
+
+<thead>
+<tr>
+<th>Cartão</th>
+<th>Valor</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>Nubank</td>
+<td><input id="faturaNubank" type="number" class="input"></td>
+</tr>
+
+<tr>
+<td>Banco do Brasil</td>
+<td><input id="faturaBB" type="number" class="input"></td>
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+
+<section class="card">
+
+<h2 class="card__title">Planejamento</h2>
+
+<div class="grid">
+
+<div class="field">
+<label>Faculdade</label>
+<input id="faculdade" type="number" class="input">
+</div>
+
+<div class="field">
+<label>Dinheiro para gastar</label>
+<input id="gastar" type="number" class="input">
+</div>
+
+</div>
+
+</section>
+
+
+<section class="card card--resultado">
+
+<h2 class="card__title">Resumo</h2>
+
+<p>Total que sobrou no mês:</p>
+
+<h3 id="saldoTotal">R$ 0</h3>
+
+</section>
+
+</main>
+
+
+<footer class="footer">
+
+<p>© 2026 Grana Ninja Azul</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
